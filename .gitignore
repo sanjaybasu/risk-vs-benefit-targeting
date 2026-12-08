@@ -1,5 +1,18 @@
-# Keep the public repo CODE-ONLY.
+# Keep the public repo CODE-ONLY (no data, results, PHI, or manuscript/appendix/figure/table artifacts).
 data/
+results/
+scoring/
+llm_masked/
+CANONICAL_NUMBERS.md
+LEDGER.md
+scripts/41_si_tables.py
+scripts/47_build_docx.py
+scripts/48_build_pnas_pdfs.py
+1README_FIRST.htm
+Documentation/
+Images/
+Programs/
+install/
 *.parquet
 *.dta
 *.csv
@@ -12,6 +25,9 @@ data/
 output/
 *.png
 *.pdf
+*.docx
+*.tex
+*.out
 .venv/
 __pycache__/
 .pytest_cache/
@@ -26,4 +42,3 @@ predictions_llm/
 predictions_dopfn/
 predictions_tierA/
 predictions_rose/
-scoring/*.parquet
